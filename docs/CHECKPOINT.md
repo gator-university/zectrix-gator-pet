@@ -1,6 +1,6 @@
 # 开发 checkpoint
 
-更新日期：2026-11-20（Asia/Shanghai）
+更新日期：2026-12-09（Asia/Shanghai）
 
 ## 恢复入口
 
@@ -23,7 +23,7 @@
 - 已知工具限制：当前 stable toolchain 没有 rustfmt；`npm test` 的 Node 测试调度器被子进程 `EPERM` 阻止，但两个测试文件分别运行通过。
 - 一次误运行的 `preview --help` 被 CLI 当作实际预览命令，命令期间用户目录 `state.json` 的时间戳发生变化；备份步骤报访问拒绝。未读取或回滚该文件，也未继续访问用户缓存。
 - 交接中的可选项为 GitHub Actions CI、SDK tag 固定和 `binarySha256`；尚未选择实施范围。
-- 新功能先更新 SPEC 和任务票，再按用户确认的范围实施。多任务改版已提交并推送到 `mine/main`（`05cddb8`），未安装、未发布，也未重启 DSH。
+- 新功能先更新 SPEC 和任务票，再按用户确认的范围实施。多任务改版已打包为 `0.9.0`（`plugin/bin/dsh-pet.exe` SHA256: `4E0A94FF283E016225B01D739C64FB7FB8980F165BCC6ED037D9061CBD4BFE55`），Rust 121 项测试与插件 25 项测试全过，将提交并打 tag `v0.9.0` 推送到 `mine/main`。
 
 ## Git 写入结论（2026-11-20）
 
